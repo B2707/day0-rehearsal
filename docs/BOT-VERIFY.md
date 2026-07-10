@@ -1,3 +1,3 @@
-# Bot verification
+# Bot gate verify
 
-Review bot hello-world verify — opened 2026-07-08 per docs/RUNBOOKS.md "Bring the review bot online" step 3.
+DAY0 rehearsal hello-world PR — proves the gate, then gets closed.
